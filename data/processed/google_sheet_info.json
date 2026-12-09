@@ -1,0 +1,56 @@
+{
+  "spreadsheet_id": "1pM9RRNbKtN1TxmPAXfF7NwAwirRLP2I4YaexwnRWwuw",
+  "title": "TechPro 2027 - Commercial Analytics (Looker Source)",
+  "url": "https://docs.google.com/spreadsheets/d/1pM9RRNbKtN1TxmPAXfF7NwAwirRLP2I4YaexwnRWwuw/edit",
+  "owner_account": "diegoalejandroescobarahona1@gmail.com",
+  "locale": "es_MX",
+  "timezone": "Etc/GMT",
+  "sharing_status": "private_owner_only",
+  "tabs": [
+    {
+      "sheet_id": 0,
+      "title": "Resumen_Mensual_Looker",
+      "source_file": "data/processed/looker_monthly_cube.csv",
+      "rows_including_header": 1274,
+      "data_rows": 1273,
+      "columns": [
+        "MES_NUM",
+        "ANIO_MES",
+        "MES_ABBR",
+        "TRIMESTRE",
+        "ZONA",
+        "ESTADO",
+        "CANAL",
+        "TIPO_PRODUCTO",
+        "VENTA_USD",
+        "TRANSACCIONES",
+        "REGISTROS_CERO",
+        "REGISTROS_NEGATIVOS",
+        "DUPLICADOS_EXACTOS"
+      ],
+      "total_transactions": 42066,
+      "total_sales_usd_cube_sum": 234045986.47,
+      "total_sales_usd_official": 234045986.47
+    },
+    {
+      "sheet_id": 328129477,
+      "title": "Anomalias_Detalle",
+      "source_file": "data/processed/anomalies_detail.csv",
+      "rows_including_header": 249,
+      "data_rows": 248,
+      "columns": [
+        "EXCEL_ROW",
+        "ANIO_MES",
+        "FECHA",
+        "ZONA",
+        "ESTADO",
+        "CANAL",
+        "TIPO_PRODUCTO",
+        "VENTA",
+        "TIPO_ANOMALIA",
+        "SEVERIDAD",
+        "OBSERVACION"
+      ]
+    }
+  ]
+}

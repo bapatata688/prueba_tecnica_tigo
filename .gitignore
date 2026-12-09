@@ -1,0 +1,19 @@
+# Raw proprietary case files & deliverables with raw data
+data/raw/
+data/processed/techpro_looker.csv
+data/processed/looker_monthly_cube.csv
+Prepaid Intern - Prueba Técnica y Comercial 2.*
+deliverables/*.xlsx
+deliverables/*.docx
+deliverables/*.pdf
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+~$*
+*.tmp

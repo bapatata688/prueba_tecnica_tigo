@@ -1,0 +1,845 @@
+{
+  "kpis": {
+    "total_sales": 234045986.47,
+    "total_rows": 42066,
+    "avg_ticket": 5563.78,
+    "software_sales": 206817071.08,
+    "software_share_pct": 88.37,
+    "hardware_sales": 27228915.39,
+    "hardware_share_pct": 11.63,
+    "top_channel": "DEALER",
+    "top_channel_sales": 116359485.2,
+    "top_channel_share_pct": 49.72,
+    "top_zone": "CENTER",
+    "top_zone_sales": 80415469.74,
+    "top_zone_share_pct": 34.36,
+    "top_state": "TEXAS",
+    "top_state_sales": 43840499.86,
+    "top_state_share_pct": 18.73,
+    "top_5_states_share_pct": 59.86,
+    "december_sales": 29148243.85,
+    "february_sales": 16607243.17,
+    "avg_jan_nov_sales": 18627067.51
+  },
+  "monthly": [
+    {
+      "MES_NUM": 1,
+      "ANIO_MES": "ENERO",
+      "MES_ABBR": "Ene",
+      "VENTA": 18825652.74,
+      "REGISTROS": 3414,
+      "SHARE_PCT": 8.04,
+      "MOM_PCT": NaN,
+      "TICKET_PROM": 5514.25
+    },
+    {
+      "MES_NUM": 2,
+      "ANIO_MES": "FEBRERO",
+      "MES_ABBR": "Feb",
+      "VENTA": 16607243.17,
+      "REGISTROS": 3109,
+      "SHARE_PCT": 7.1,
+      "MOM_PCT": -11.78,
+      "TICKET_PROM": 5341.67
+    },
+    {
+      "MES_NUM": 3,
+      "ANIO_MES": "MARZO",
+      "MES_ABBR": "Mar",
+      "VENTA": 18425666.0,
+      "REGISTROS": 3380,
+      "SHARE_PCT": 7.87,
+      "MOM_PCT": 10.95,
+      "TICKET_PROM": 5451.38
+    },
+    {
+      "MES_NUM": 4,
+      "ANIO_MES": "ABRIL",
+      "MES_ABBR": "Abr",
+      "VENTA": 17003762.49,
+      "REGISTROS": 3249,
+      "SHARE_PCT": 7.27,
+      "MOM_PCT": -7.72,
+      "TICKET_PROM": 5233.54
+    },
+    {
+      "MES_NUM": 5,
+      "ANIO_MES": "MAYO",
+      "MES_ABBR": "May",
+      "VENTA": 19142323.64,
+      "REGISTROS": 3676,
+      "SHARE_PCT": 8.18,
+      "MOM_PCT": 12.58,
+      "TICKET_PROM": 5207.38
+    },
+    {
+      "MES_NUM": 6,
+      "ANIO_MES": "JUNIO",
+      "MES_ABBR": "Jun",
+      "VENTA": 19019719.49,
+      "REGISTROS": 3554,
+      "SHARE_PCT": 8.13,
+      "MOM_PCT": -0.64,
+      "TICKET_PROM": 5351.64
+    },
+    {
+      "MES_NUM": 7,
+      "ANIO_MES": "JULIO",
+      "MES_ABBR": "Jul",
+      "VENTA": 20504174.0,
+      "REGISTROS": 3670,
+      "SHARE_PCT": 8.76,
+      "MOM_PCT": 7.8,
+      "TICKET_PROM": 5586.97
+    },
+    {
+      "MES_NUM": 8,
+      "ANIO_MES": "AGOSTO",
+      "MES_ABBR": "Ago",
+      "VENTA": 18515440.25,
+      "REGISTROS": 3665,
+      "SHARE_PCT": 7.91,
+      "MOM_PCT": -9.7,
+      "TICKET_PROM": 5051.96
+    },
+    {
+      "MES_NUM": 9,
+      "ANIO_MES": "SEPTIEMBRE",
+      "MES_ABBR": "Sep",
+      "VENTA": 17271934.43,
+      "REGISTROS": 3547,
+      "SHARE_PCT": 7.38,
+      "MOM_PCT": -6.72,
+      "TICKET_PROM": 4869.45
+    },
+    {
+      "MES_NUM": 10,
+      "ANIO_MES": "OCTUBRE",
+      "MES_ABBR": "Oct",
+      "VENTA": 19504952.2,
+      "REGISTROS": 3592,
+      "SHARE_PCT": 8.33,
+      "MOM_PCT": 12.93,
+      "TICKET_PROM": 5430.11
+    },
+    {
+      "MES_NUM": 11,
+      "ANIO_MES": "NOVIEMBRE",
+      "MES_ABBR": "Nov",
+      "VENTA": 20076874.22,
+      "REGISTROS": 3455,
+      "SHARE_PCT": 8.58,
+      "MOM_PCT": 2.93,
+      "TICKET_PROM": 5810.96
+    },
+    {
+      "MES_NUM": 12,
+      "ANIO_MES": "DICIEMBRE",
+      "MES_ABBR": "Dic",
+      "VENTA": 29148243.85,
+      "REGISTROS": 3755,
+      "SHARE_PCT": 12.45,
+      "MOM_PCT": 45.18,
+      "TICKET_PROM": 7762.52
+    }
+  ],
+  "quarterly": [
+    {
+      "TRIMESTRE": "Q1",
+      "VENTA": 53858561.91,
+      "REGISTROS": 9903,
+      "SHARE_PCT": 23.01
+    },
+    {
+      "TRIMESTRE": "Q2",
+      "VENTA": 55165805.61,
+      "REGISTROS": 10479,
+      "SHARE_PCT": 23.57
+    },
+    {
+      "TRIMESTRE": "Q3",
+      "VENTA": 56291548.68,
+      "REGISTROS": 10882,
+      "SHARE_PCT": 24.05
+    },
+    {
+      "TRIMESTRE": "Q4",
+      "VENTA": 68730070.27,
+      "REGISTROS": 10802,
+      "SHARE_PCT": 29.37
+    }
+  ],
+  "by_product": [
+    {
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 206817071.08,
+      "REGISTROS": 23133,
+      "SHARE_PCT": 88.37,
+      "TICKET_PROM": 8940.35
+    },
+    {
+      "TIPO_PRODUCTO": "HARDWARE",
+      "VENTA": 27228915.39,
+      "REGISTROS": 18933,
+      "SHARE_PCT": 11.63,
+      "TICKET_PROM": 1438.17
+    }
+  ],
+  "by_channel": [
+    {
+      "CANAL": "DEALER",
+      "VENTA": 116359485.2,
+      "REGISTROS": 18702,
+      "SHARE_PCT": 49.72,
+      "TICKET_PROM": 6221.77
+    },
+    {
+      "CANAL": "APP",
+      "VENTA": 79740445.13,
+      "REGISTROS": 10211,
+      "SHARE_PCT": 34.07,
+      "TICKET_PROM": 7809.27
+    },
+    {
+      "CANAL": "RETAIL",
+      "VENTA": 35391978.18,
+      "REGISTROS": 9222,
+      "SHARE_PCT": 15.12,
+      "TICKET_PROM": 3837.78
+    },
+    {
+      "CANAL": "OWN STORES",
+      "VENTA": 2554077.96,
+      "REGISTROS": 3931,
+      "SHARE_PCT": 1.09,
+      "TICKET_PROM": 649.73
+    }
+  ],
+  "by_zone": [
+    {
+      "ZONA": "CENTER",
+      "VENTA": 80415469.74,
+      "REGISTROS": 12351,
+      "ESTADOS": 4,
+      "SHARE_PCT": 34.36,
+      "VENTA_POR_ESTADO": 20103867.43
+    },
+    {
+      "ZONA": "EAST",
+      "VENTA": 77072418.9,
+      "REGISTROS": 17682,
+      "ESTADOS": 6,
+      "SHARE_PCT": 32.93,
+      "VENTA_POR_ESTADO": 12845403.15
+    },
+    {
+      "ZONA": "WEST",
+      "VENTA": 76558097.84,
+      "REGISTROS": 12033,
+      "ESTADOS": 4,
+      "SHARE_PCT": 32.71,
+      "VENTA_POR_ESTADO": 19139524.46
+    }
+  ],
+  "by_state": [
+    {
+      "ZONA": "CENTER",
+      "ESTADO": "TEXAS",
+      "VENTA": 43840499.86,
+      "REGISTROS": 3712,
+      "RANK": 1,
+      "SHARE_PCT": 18.73,
+      "CUM_SHARE_PCT": 18.73,
+      "TICKET_PROM": 11810.48
+    },
+    {
+      "ZONA": "WEST",
+      "ESTADO": "CALIFORNIA",
+      "VENTA": 27293181.01,
+      "REGISTROS": 3642,
+      "RANK": 2,
+      "SHARE_PCT": 11.66,
+      "CUM_SHARE_PCT": 30.39,
+      "TICKET_PROM": 7494.01
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "NEW YORK",
+      "VENTA": 24270344.94,
+      "REGISTROS": 3783,
+      "RANK": 3,
+      "SHARE_PCT": 10.37,
+      "CUM_SHARE_PCT": 40.76,
+      "TICKET_PROM": 6415.63
+    },
+    {
+      "ZONA": "CENTER",
+      "ESTADO": "LOUISIANA",
+      "VENTA": 23381305.81,
+      "REGISTROS": 3493,
+      "RANK": 4,
+      "SHARE_PCT": 9.99,
+      "CUM_SHARE_PCT": 50.75,
+      "TICKET_PROM": 6693.76
+    },
+    {
+      "ZONA": "WEST",
+      "ESTADO": "NEVADA",
+      "VENTA": 21319262.35,
+      "REGISTROS": 3020,
+      "RANK": 5,
+      "SHARE_PCT": 9.11,
+      "CUM_SHARE_PCT": 59.86,
+      "TICKET_PROM": 7059.36
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "VIRGINIA",
+      "VENTA": 19972176.98,
+      "REGISTROS": 2964,
+      "RANK": 6,
+      "SHARE_PCT": 8.53,
+      "CUM_SHARE_PCT": 68.4,
+      "TICKET_PROM": 6738.25
+    },
+    {
+      "ZONA": "WEST",
+      "ESTADO": "WASHINGTON",
+      "VENTA": 18795575.19,
+      "REGISTROS": 2664,
+      "RANK": 7,
+      "SHARE_PCT": 8.03,
+      "CUM_SHARE_PCT": 76.43,
+      "TICKET_PROM": 7055.4
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "FLORIDA",
+      "VENTA": 9936053.44,
+      "REGISTROS": 2968,
+      "RANK": 8,
+      "SHARE_PCT": 4.25,
+      "CUM_SHARE_PCT": 80.67,
+      "TICKET_PROM": 3347.73
+    },
+    {
+      "ZONA": "WEST",
+      "ESTADO": "OREGON",
+      "VENTA": 9150079.28,
+      "REGISTROS": 2707,
+      "RANK": 9,
+      "SHARE_PCT": 3.91,
+      "CUM_SHARE_PCT": 84.58,
+      "TICKET_PROM": 3380.15
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "SOUTH CAROLINA",
+      "VENTA": 9079846.01,
+      "REGISTROS": 2614,
+      "RANK": 10,
+      "SHARE_PCT": 3.88,
+      "CUM_SHARE_PCT": 88.46,
+      "TICKET_PROM": 3473.54
+    },
+    {
+      "ZONA": "CENTER",
+      "ESTADO": "NEBRASKA",
+      "VENTA": 7504328.52,
+      "REGISTROS": 2461,
+      "RANK": 11,
+      "SHARE_PCT": 3.21,
+      "CUM_SHARE_PCT": 91.67,
+      "TICKET_PROM": 3049.3
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "MAINE",
+      "VENTA": 6988021.62,
+      "REGISTROS": 2465,
+      "RANK": 12,
+      "SHARE_PCT": 2.99,
+      "CUM_SHARE_PCT": 94.65,
+      "TICKET_PROM": 2834.9
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "NORTH CAROLINA",
+      "VENTA": 6825975.9,
+      "REGISTROS": 2888,
+      "RANK": 13,
+      "SHARE_PCT": 2.92,
+      "CUM_SHARE_PCT": 97.57,
+      "TICKET_PROM": 2363.57
+    },
+    {
+      "ZONA": "CENTER",
+      "ESTADO": "COLORADO",
+      "VENTA": 5689335.55,
+      "REGISTROS": 2685,
+      "RANK": 14,
+      "SHARE_PCT": 2.43,
+      "CUM_SHARE_PCT": 100.0,
+      "TICKET_PROM": 2118.93
+    }
+  ],
+  "mes_producto": [
+    {
+      "MES_NUM": 1,
+      "ANIO_MES": "ENERO",
+      "HARDWARE": 1552161.47,
+      "SOFTWARE": 17273491.27,
+      "TOTAL": 18825652.74
+    },
+    {
+      "MES_NUM": 2,
+      "ANIO_MES": "FEBRERO",
+      "HARDWARE": 1370559.5,
+      "SOFTWARE": 15236683.67,
+      "TOTAL": 16607243.17
+    },
+    {
+      "MES_NUM": 3,
+      "ANIO_MES": "MARZO",
+      "HARDWARE": 1671271.67,
+      "SOFTWARE": 16754394.33,
+      "TOTAL": 18425666.0
+    },
+    {
+      "MES_NUM": 4,
+      "ANIO_MES": "ABRIL",
+      "HARDWARE": 1404274.76,
+      "SOFTWARE": 15599487.72,
+      "TOTAL": 17003762.49
+    },
+    {
+      "MES_NUM": 5,
+      "ANIO_MES": "MAYO",
+      "HARDWARE": 1797409.02,
+      "SOFTWARE": 17344914.61,
+      "TOTAL": 19142323.64
+    },
+    {
+      "MES_NUM": 6,
+      "ANIO_MES": "JUNIO",
+      "HARDWARE": 2010204.44,
+      "SOFTWARE": 17009515.04,
+      "TOTAL": 19019719.49
+    },
+    {
+      "MES_NUM": 7,
+      "ANIO_MES": "JULIO",
+      "HARDWARE": 1809978.66,
+      "SOFTWARE": 18694195.33,
+      "TOTAL": 20504174.0
+    },
+    {
+      "MES_NUM": 8,
+      "ANIO_MES": "AGOSTO",
+      "HARDWARE": 1884848.09,
+      "SOFTWARE": 16630592.16,
+      "TOTAL": 18515440.25
+    },
+    {
+      "MES_NUM": 9,
+      "ANIO_MES": "SEPTIEMBRE",
+      "HARDWARE": 1555494.37,
+      "SOFTWARE": 15716440.06,
+      "TOTAL": 17271934.43
+    },
+    {
+      "MES_NUM": 10,
+      "ANIO_MES": "OCTUBRE",
+      "HARDWARE": 1766042.01,
+      "SOFTWARE": 17738910.19,
+      "TOTAL": 19504952.2
+    },
+    {
+      "MES_NUM": 11,
+      "ANIO_MES": "NOVIEMBRE",
+      "HARDWARE": 2399846.2,
+      "SOFTWARE": 17677028.02,
+      "TOTAL": 20076874.22
+    },
+    {
+      "MES_NUM": 12,
+      "ANIO_MES": "DICIEMBRE",
+      "HARDWARE": 8006825.19,
+      "SOFTWARE": 21141418.67,
+      "TOTAL": 29148243.85
+    }
+  ],
+  "mes_canal": [
+    {
+      "MES_NUM": 1,
+      "ANIO_MES": "ENERO",
+      "APP": 5494980.27,
+      "DEALER": 10133183.09,
+      "OWN STORES": 362503.38,
+      "RETAIL": 2834986.0,
+      "TOTAL": 18825652.74
+    },
+    {
+      "MES_NUM": 2,
+      "ANIO_MES": "FEBRERO",
+      "APP": 5017594.71,
+      "DEALER": 8789896.39,
+      "OWN STORES": 263852.94,
+      "RETAIL": 2535899.13,
+      "TOTAL": 16607243.17
+    },
+    {
+      "MES_NUM": 3,
+      "ANIO_MES": "MARZO",
+      "APP": 5823014.8,
+      "DEALER": 9515977.77,
+      "OWN STORES": 251461.92,
+      "RETAIL": 2835211.52,
+      "TOTAL": 18425666.0
+    },
+    {
+      "MES_NUM": 4,
+      "ANIO_MES": "ABRIL",
+      "APP": 5289182.5,
+      "DEALER": 8774976.73,
+      "OWN STORES": 193808.53,
+      "RETAIL": 2745794.73,
+      "TOTAL": 17003762.49
+    },
+    {
+      "MES_NUM": 5,
+      "ANIO_MES": "MAYO",
+      "APP": 6369577.55,
+      "DEALER": 9472681.69,
+      "OWN STORES": 216795.55,
+      "RETAIL": 3083268.84,
+      "TOTAL": 19142323.64
+    },
+    {
+      "MES_NUM": 6,
+      "ANIO_MES": "JUNIO",
+      "APP": 6461142.64,
+      "DEALER": 9360449.67,
+      "OWN STORES": 249412.28,
+      "RETAIL": 2948714.89,
+      "TOTAL": 19019719.49
+    },
+    {
+      "MES_NUM": 7,
+      "ANIO_MES": "JULIO",
+      "APP": 6876150.87,
+      "DEALER": 10198854.85,
+      "OWN STORES": 265255.82,
+      "RETAIL": 3163912.46,
+      "TOTAL": 20504174.0
+    },
+    {
+      "MES_NUM": 8,
+      "ANIO_MES": "AGOSTO",
+      "APP": 6360616.11,
+      "DEALER": 9660582.36,
+      "OWN STORES": 217485.83,
+      "RETAIL": 2276755.95,
+      "TOTAL": 18515440.25
+    },
+    {
+      "MES_NUM": 9,
+      "ANIO_MES": "SEPTIEMBRE",
+      "APP": 5901697.82,
+      "DEALER": 8796807.23,
+      "OWN STORES": 152903.41,
+      "RETAIL": 2420525.97,
+      "TOTAL": 17271934.43
+    },
+    {
+      "MES_NUM": 10,
+      "ANIO_MES": "OCTUBRE",
+      "APP": 6570900.68,
+      "DEALER": 9543357.05,
+      "OWN STORES": 129317.87,
+      "RETAIL": 3261376.6,
+      "TOTAL": 19504952.2
+    },
+    {
+      "MES_NUM": 11,
+      "ANIO_MES": "NOVIEMBRE",
+      "APP": 7126840.85,
+      "DEALER": 9506905.93,
+      "OWN STORES": 102099.05,
+      "RETAIL": 3341028.39,
+      "TOTAL": 20076874.22
+    },
+    {
+      "MES_NUM": 12,
+      "ANIO_MES": "DICIEMBRE",
+      "APP": 12448746.34,
+      "DEALER": 12605812.44,
+      "OWN STORES": 149181.39,
+      "RETAIL": 3944503.69,
+      "TOTAL": 29148243.85
+    }
+  ],
+  "canal_producto": [
+    {
+      "CANAL": "DEALER",
+      "HARDWARE": 9142716.19,
+      "SOFTWARE": 107216769.01,
+      "TOTAL": 116359485.2,
+      "SOFTWARE_PCT": 92.14,
+      "HARDWARE_PCT": 7.86
+    },
+    {
+      "CANAL": "APP",
+      "HARDWARE": 14806349.97,
+      "SOFTWARE": 64934095.17,
+      "TOTAL": 79740445.13,
+      "SOFTWARE_PCT": 81.43,
+      "HARDWARE_PCT": 18.57
+    },
+    {
+      "CANAL": "RETAIL",
+      "HARDWARE": 2852478.19,
+      "SOFTWARE": 32539499.99,
+      "TOTAL": 35391978.18,
+      "SOFTWARE_PCT": 91.94,
+      "HARDWARE_PCT": 8.06
+    },
+    {
+      "CANAL": "OWN STORES",
+      "HARDWARE": 427371.05,
+      "SOFTWARE": 2126706.92,
+      "TOTAL": 2554077.96,
+      "SOFTWARE_PCT": 83.27,
+      "HARDWARE_PCT": 16.73
+    }
+  ],
+  "zona_canal": [
+    {
+      "ZONA": "CENTER",
+      "APP": 29539514.47,
+      "DEALER": 33920860.18,
+      "OWN STORES": 1225091.86,
+      "RETAIL": 15730003.23,
+      "TOTAL": 80415469.74
+    },
+    {
+      "ZONA": "EAST",
+      "APP": 20929695.16,
+      "DEALER": 41424841.39,
+      "OWN STORES": 762311.23,
+      "RETAIL": 13955571.12,
+      "TOTAL": 77072418.9
+    },
+    {
+      "ZONA": "WEST",
+      "APP": 29271235.5,
+      "DEALER": 41013783.62,
+      "OWN STORES": 566674.88,
+      "RETAIL": 5706403.83,
+      "TOTAL": 76558097.84
+    }
+  ],
+  "zona_producto": [
+    {
+      "ZONA": "CENTER",
+      "HARDWARE": 10119641.6,
+      "SOFTWARE": 70295828.14,
+      "TOTAL": 80415469.74
+    },
+    {
+      "ZONA": "EAST",
+      "HARDWARE": 8207719.41,
+      "SOFTWARE": 68864699.49,
+      "TOTAL": 77072418.9
+    },
+    {
+      "ZONA": "WEST",
+      "HARDWARE": 8901554.38,
+      "SOFTWARE": 67656543.45,
+      "TOTAL": 76558097.84
+    }
+  ],
+  "dec_lift_channel": [
+    {
+      "CANAL": "APP",
+      "PROM_ENE_NOV": 6117427.16,
+      "DICIEMBRE": 12448746.34,
+      "LIFT_PCT": 103.5
+    },
+    {
+      "CANAL": "RETAIL",
+      "PROM_ENE_NOV": 2858861.32,
+      "DICIEMBRE": 3944503.69,
+      "LIFT_PCT": 37.97
+    },
+    {
+      "CANAL": "DEALER",
+      "PROM_ENE_NOV": 9432152.07,
+      "DICIEMBRE": 12605812.44,
+      "LIFT_PCT": 33.65
+    },
+    {
+      "CANAL": "OWN STORES",
+      "PROM_ENE_NOV": 218626.96,
+      "DICIEMBRE": 149181.39,
+      "LIFT_PCT": -31.76
+    }
+  ],
+  "dec_lift_product": [
+    {
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "PROM_ENE_NOV": 16879604.76,
+      "DICIEMBRE": 21141418.67,
+      "LIFT_PCT": 25.25
+    },
+    {
+      "TIPO_PRODUCTO": "HARDWARE",
+      "PROM_ENE_NOV": 1747462.75,
+      "DICIEMBRE": 8006825.19,
+      "LIFT_PCT": 358.2
+    }
+  ],
+  "top_10_combos": [
+    {
+      "ZONA": "CENTER",
+      "ESTADO": "TEXAS",
+      "CANAL": "DEALER",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 15861708.0,
+      "REGISTROS": 995,
+      "SHARE_PCT": 6.78
+    },
+    {
+      "ZONA": "WEST",
+      "ESTADO": "CALIFORNIA",
+      "CANAL": "DEALER",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 15341126.93,
+      "REGISTROS": 874,
+      "SHARE_PCT": 6.55
+    },
+    {
+      "ZONA": "CENTER",
+      "ESTADO": "TEXAS",
+      "CANAL": "APP",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 12633299.39,
+      "REGISTROS": 365,
+      "SHARE_PCT": 5.4
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "VIRGINIA",
+      "CANAL": "DEALER",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 11875536.22,
+      "REGISTROS": 617,
+      "SHARE_PCT": 5.07
+    },
+    {
+      "ZONA": "WEST",
+      "ESTADO": "NEVADA",
+      "CANAL": "DEALER",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 10045284.19,
+      "REGISTROS": 656,
+      "SHARE_PCT": 4.29
+    },
+    {
+      "ZONA": "CENTER",
+      "ESTADO": "TEXAS",
+      "CANAL": "RETAIL",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 9682604.05,
+      "REGISTROS": 365,
+      "SHARE_PCT": 4.14
+    },
+    {
+      "ZONA": "CENTER",
+      "ESTADO": "LOUISIANA",
+      "CANAL": "DEALER",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 9674711.47,
+      "REGISTROS": 900,
+      "SHARE_PCT": 4.13
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "NEW YORK",
+      "CANAL": "DEALER",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 9447097.85,
+      "REGISTROS": 946,
+      "SHARE_PCT": 4.04
+    },
+    {
+      "ZONA": "WEST",
+      "ESTADO": "WASHINGTON",
+      "CANAL": "APP",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 7909403.24,
+      "REGISTROS": 365,
+      "SHARE_PCT": 3.38
+    },
+    {
+      "ZONA": "EAST",
+      "ESTADO": "NEW YORK",
+      "CANAL": "RETAIL",
+      "TIPO_PRODUCTO": "SOFTWARE",
+      "VENTA": 7472230.08,
+      "REGISTROS": 365,
+      "SHARE_PCT": 3.19
+    }
+  ],
+  "by_dow": [
+    {
+      "DIA_SEMANA_NUM": 0,
+      "DIA_SEMANA": "Lunes",
+      "VENTA": 39086069.31,
+      "REGISTROS": 6065,
+      "SHARE_PCT": 16.7
+    },
+    {
+      "DIA_SEMANA_NUM": 1,
+      "DIA_SEMANA": "Martes",
+      "VENTA": 24046721.71,
+      "REGISTROS": 5218,
+      "SHARE_PCT": 10.27
+    },
+    {
+      "DIA_SEMANA_NUM": 2,
+      "DIA_SEMANA": "Miércoles",
+      "VENTA": 37721278.27,
+      "REGISTROS": 6285,
+      "SHARE_PCT": 16.12
+    },
+    {
+      "DIA_SEMANA_NUM": 3,
+      "DIA_SEMANA": "Jueves",
+      "VENTA": 33412146.57,
+      "REGISTROS": 6166,
+      "SHARE_PCT": 14.28
+    },
+    {
+      "DIA_SEMANA_NUM": 4,
+      "DIA_SEMANA": "Viernes",
+      "VENTA": 33079500.16,
+      "REGISTROS": 6194,
+      "SHARE_PCT": 14.13
+    },
+    {
+      "DIA_SEMANA_NUM": 5,
+      "DIA_SEMANA": "Sábado",
+      "VENTA": 32724573.79,
+      "REGISTROS": 6060,
+      "SHARE_PCT": 13.98
+    },
+    {
+      "DIA_SEMANA_NUM": 6,
+      "DIA_SEMANA": "Domingo",
+      "VENTA": 33975696.65,
+      "REGISTROS": 6078,
+      "SHARE_PCT": 14.52
+    }
+  ]
+}

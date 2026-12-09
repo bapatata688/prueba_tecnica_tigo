@@ -1,0 +1,213 @@
+{
+  "techpro": {
+    "dataset": "DB TechPro",
+    "rows": 42066,
+    "columns": 7,
+    "date_range": {
+      "min": "2027-01-01",
+      "max": "2027-12-31",
+      "unique_dates": 365
+    },
+    "cardinality": {
+      "ANIO_MES": 12,
+      "ZONA": 3,
+      "ESTADO": 14,
+      "CANAL": 4,
+      "TIPO_PRODUCTO": 2
+    },
+    "completeness": {
+      "null_counts": {
+        "ANIO_MES": 0,
+        "FECHA": 0,
+        "ZONA": 0,
+        "ESTADO": 0,
+        "CANAL": 0,
+        "TIPO_PRODUCTO": 0,
+        "VENTA": 0
+      },
+      "total_nulls": 0,
+      "whitespace_issues": {
+        "ANIO_MES": 0,
+        "ZONA": 0,
+        "ESTADO": 0,
+        "CANAL": 0,
+        "TIPO_PRODUCTO": 0
+      }
+    },
+    "consistency": {
+      "anio_mes_vs_fecha_mismatches": 0,
+      "state_to_multiple_zones": {},
+      "multi_row_grain_groups": 6686,
+      "multi_row_grain_extra_rows": 8506,
+      "max_rows_per_grain": 4
+    },
+    "sales_distribution": {
+      "total_sales": 234045986.47,
+      "mean": 5563.78,
+      "mean_positive_only": 5595.45,
+      "median": 1180.39,
+      "std": 9760.19,
+      "min": -699.51,
+      "q1": 255.37,
+      "q3": 6137.91,
+      "iqr_upper_fence": 14961.71,
+      "max": 245971.94
+    },
+    "anomalies": {
+      "negative_sales": {
+        "count": 1,
+        "pct_rows": 0.0024,
+        "amount_usd": -699.51,
+        "materiality_pct_sales": -0.000299,
+        "records": [
+          {
+            "EXCEL_ROW": 36993,
+            "FECHA": "2027-11-19",
+            "ZONA": "EAST",
+            "ESTADO": "FLORIDA",
+            "CANAL": "DEALER",
+            "TIPO_PRODUCTO": "SOFTWARE",
+            "VENTA": -699.51264
+          }
+        ]
+      },
+      "zero_sales": {
+        "count": 237,
+        "pct_rows": 0.5634,
+        "amount_usd": 0.0,
+        "breakdown_canal_producto": [
+          {
+            "CANAL": "DEALER",
+            "TIPO_PRODUCTO": "SOFTWARE",
+            "REGISTROS_CERO": 185
+          },
+          {
+            "CANAL": "RETAIL",
+            "TIPO_PRODUCTO": "SOFTWARE",
+            "REGISTROS_CERO": 17
+          },
+          {
+            "CANAL": "RETAIL",
+            "TIPO_PRODUCTO": "HARDWARE",
+            "REGISTROS_CERO": 16
+          },
+          {
+            "CANAL": "DEALER",
+            "TIPO_PRODUCTO": "HARDWARE",
+            "REGISTROS_CERO": 8
+          },
+          {
+            "CANAL": "OWN STORES",
+            "TIPO_PRODUCTO": "HARDWARE",
+            "REGISTROS_CERO": 7
+          },
+          {
+            "CANAL": "APP",
+            "TIPO_PRODUCTO": "SOFTWARE",
+            "REGISTROS_CERO": 2
+          },
+          {
+            "CANAL": "OWN STORES",
+            "TIPO_PRODUCTO": "SOFTWARE",
+            "REGISTROS_CERO": 2
+          }
+        ]
+      },
+      "exact_duplicates": {
+        "extra_duplicate_rows": 5,
+        "total_involved_rows": 10,
+        "pct_rows": 0.0119,
+        "amount_usd": 144.4,
+        "materiality_pct_sales": 6.2e-05,
+        "records": [
+          {
+            "EXCEL_ROW": 3283,
+            "FECHA": "2027-01-30",
+            "ZONA": "EAST",
+            "ESTADO": "NEW YORK",
+            "CANAL": "DEALER",
+            "TIPO_PRODUCTO": "SOFTWARE",
+            "VENTA": 28.31872
+          },
+          {
+            "EXCEL_ROW": 33952,
+            "FECHA": "2027-10-24",
+            "ZONA": "CENTER",
+            "ESTADO": "TEXAS",
+            "CANAL": "DEALER",
+            "TIPO_PRODUCTO": "HARDWARE",
+            "VENTA": 28.31872
+          },
+          {
+            "EXCEL_ROW": 34354,
+            "FECHA": "2027-10-27",
+            "ZONA": "EAST",
+            "ESTADO": "FLORIDA",
+            "CANAL": "DEALER",
+            "TIPO_PRODUCTO": "HARDWARE",
+            "VENTA": 28.31872
+          },
+          {
+            "EXCEL_ROW": 37884,
+            "FECHA": "2027-11-27",
+            "ZONA": "WEST",
+            "ESTADO": "WASHINGTON",
+            "CANAL": "DEALER",
+            "TIPO_PRODUCTO": "HARDWARE",
+            "VENTA": 31.1296
+          },
+          {
+            "EXCEL_ROW": 41910,
+            "FECHA": "2027-12-30",
+            "ZONA": "EAST",
+            "ESTADO": "MAINE",
+            "CANAL": "DEALER",
+            "TIPO_PRODUCTO": "HARDWARE",
+            "VENTA": 28.31872
+          }
+        ]
+      },
+      "total_official_preserved": 234045986.47,
+      "hypothetical_cleaned_total": 234046541.58
+    },
+    "engineering_recommendations": [
+      "Incorporar clave primaria transaction_id / order_id para distinguir transacciones legítimas repetidas de duplicados reales de ingesta.",
+      "Separar explícitamente notas de crédito/devoluciones mediante columna tipo_movimiento o flag_devolucion en lugar de mezclar montos negativos en VENTA.",
+      "Filtrar o etiquetar registros en $0.00 al calcular KPIs de ticket promedio para evitar sesgo a la baja en Dealer-Software (185 de 237 ceros).",
+      "Automatizar pruebas de esquema y calidad (Great Expectations / dbt tests) para validar nulls, rangos de fecha y mapeo Estado-Zona en cada carga."
+    ]
+  },
+  "streaming": {
+    "dataset": "DB Streaming",
+    "tables": {
+      "Netflix": {
+        "rows": 10,
+        "nulls": 0,
+        "unique_clients": 10,
+        "min_price": 10.99,
+        "max_price": 14.99
+      },
+      "Amazon Prime": {
+        "rows": 10,
+        "nulls": 0,
+        "unique_clients": 10,
+        "min_price": 14.99,
+        "max_price": 14.99
+      },
+      "Disney +": {
+        "rows": 10,
+        "nulls": 0,
+        "unique_clients": 10,
+        "min_price": 5.99,
+        "max_price": 5.99
+      },
+      "HBO Max": {
+        "rows": 10,
+        "nulls": 0,
+        "unique_clients": 10,
+        "min_price": 5.99,
+        "max_price": 5.99
+      }
+    }
+  }
+}

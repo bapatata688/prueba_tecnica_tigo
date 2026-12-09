@@ -1,0 +1,153 @@
+{
+  "literal_a": {
+    "title": "Suscriptores con Netflix y también HBO Max",
+    "join_type": "INNER JOIN",
+    "diagram_position": "Centro",
+    "sql": "SELECT\n    n.Cliente,\n    n.Plataforma AS plataforma_netflix,\n    n.Precio     AS precio_netflix,\n    h.Plataforma AS plataforma_hbo,\n    h.Precio     AS precio_hbo\nFROM suscriptores_netflix AS n\nINNER JOIN suscriptores_hbo AS h\n    ON n.Cliente = h.Cliente\nORDER BY n.Cliente;",
+    "row_count": 4,
+    "rows": [
+      {
+        "Cliente": "Andrés",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 10.99,
+        "plataforma_hbo": "HBO Max",
+        "precio_hbo": 5.99
+      },
+      {
+        "Cliente": "Daniel",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 14.99,
+        "plataforma_hbo": "HBO Max",
+        "precio_hbo": 5.99
+      },
+      {
+        "Cliente": "Gerardo",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 14.99,
+        "plataforma_hbo": "HBO Max",
+        "precio_hbo": 5.99
+      },
+      {
+        "Cliente": "Juan",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 12.99,
+        "plataforma_hbo": "HBO Max",
+        "precio_hbo": 5.99
+      }
+    ]
+  },
+  "literal_b": {
+    "title": "Suscriptores que sólo tienen Amazon Prime Video y no tienen Netflix",
+    "join_type": "LEFT JOIN ... WHERE n.Cliente IS NULL",
+    "diagram_position": "Izquierda medio",
+    "sql": "SELECT\n    a.Cliente,\n    a.Plataforma,\n    a.Precio\nFROM suscriptores_amazon AS a\nLEFT JOIN suscriptores_netflix AS n\n    ON a.Cliente = n.Cliente\nWHERE n.Cliente IS NULL\nORDER BY a.Cliente;",
+    "row_count": 5,
+    "rows": [
+      {
+        "Cliente": "Karla",
+        "Plataforma": "Amazon Prime",
+        "Precio": 14.99
+      },
+      {
+        "Cliente": "Luis",
+        "Plataforma": "Amazon Prime",
+        "Precio": 14.99
+      },
+      {
+        "Cliente": "María",
+        "Plataforma": "Amazon Prime",
+        "Precio": 14.99
+      },
+      {
+        "Cliente": "Nadia",
+        "Plataforma": "Amazon Prime",
+        "Precio": 14.99
+      },
+      {
+        "Cliente": "Olga",
+        "Plataforma": "Amazon Prime",
+        "Precio": 14.99
+      }
+    ]
+  },
+  "literal_c": {
+    "title": "Suscriptores de Netflix y suscriptores de Disney + que también están suscritos a Netflix",
+    "join_type": "LEFT JOIN",
+    "diagram_position": "Arriba izquierda",
+    "sql": "SELECT\n    n.Cliente,\n    n.Plataforma AS plataforma_netflix,\n    n.Precio     AS precio_netflix,\n    d.Plataforma AS plataforma_disney,\n    d.Precio     AS precio_disney\nFROM suscriptores_netflix AS n\nLEFT JOIN suscriptores_disney AS d\n    ON n.Cliente = d.Cliente\nORDER BY n.Cliente;",
+    "matched_disney_count": 3,
+    "row_count": 10,
+    "rows": [
+      {
+        "Cliente": "Andrés",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 10.99,
+        "plataforma_disney": null,
+        "precio_disney": null
+      },
+      {
+        "Cliente": "Blanca",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 14.99,
+        "plataforma_disney": "Disney +",
+        "precio_disney": 5.99
+      },
+      {
+        "Cliente": "Carlos",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 12.99,
+        "plataforma_disney": "Disney +",
+        "precio_disney": 5.99
+      },
+      {
+        "Cliente": "Daniel",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 14.99,
+        "plataforma_disney": null,
+        "precio_disney": null
+      },
+      {
+        "Cliente": "Elisa",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 12.99,
+        "plataforma_disney": null,
+        "precio_disney": null
+      },
+      {
+        "Cliente": "Francisco",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 10.99,
+        "plataforma_disney": null,
+        "precio_disney": null
+      },
+      {
+        "Cliente": "Gerardo",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 14.99,
+        "plataforma_disney": "Disney +",
+        "precio_disney": 5.99
+      },
+      {
+        "Cliente": "Helen",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 14.99,
+        "plataforma_disney": null,
+        "precio_disney": null
+      },
+      {
+        "Cliente": "Irma",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 10.99,
+        "plataforma_disney": null,
+        "precio_disney": null
+      },
+      {
+        "Cliente": "Juan",
+        "plataforma_netflix": "Netflix",
+        "precio_netflix": 12.99,
+        "plataforma_disney": null,
+        "precio_disney": null
+      }
+    ]
+  }
+}
