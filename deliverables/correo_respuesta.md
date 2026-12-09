@@ -47,7 +47,7 @@ Por este medio hago entrega formal de la resolución del **Caso Práctico — Pr
 
 ### Recursos Complementarios (Opcionales)
 
-- **Repositorio de código reproducible (Python + SQL/DuckDB + Pipeline):** `[LINK_REPOSITORIO_GITHUB]`
+- **Repositorio de código reproducible (Python + SQL/DuckDB + Pipeline):** https://github.com/bapatata688/prueba_tecnica_tigo
 - **Dashboard interactivo en Google Looker Studio:** `[LINK_DASHBOARD_LOOKER_STUDIO]`
 
 Quedo atento a cualquier consulta o comentario adicional, así como a los siguientes pasos del proceso.
