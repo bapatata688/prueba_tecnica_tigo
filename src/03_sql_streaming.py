@@ -136,24 +136,24 @@ def mark_venn_diagram(docx_path, out_path) -> None:
             "label": "a",
             "bbox": (pad_x + 216, 114, pad_x + 392, 224),  # Center INNER JOIN Venn
             "badge_pos": (pad_x + 384, 118),
-            "color": (0, 55, 123, 255),  # Navy #00377B
-            "fill": (0, 55, 123, 18),
+            "color": (27, 54, 93, 255),    # Oxford Navy #1B365D
+            "fill": (27, 54, 93, 16),
             "desc": "a) Netflix y HBO Max (INNER)",
         },
         {
             "label": "b",
             "bbox": (pad_x - 8, 182, pad_x + 168, 290),  # Middle-left LEFT JOIN IS NULL
             "badge_pos": (pad_x + 164, 188),
-            "color": (217, 119, 6, 255),  # Amber #D97706
-            "fill": (217, 119, 6, 18),
+            "color": (176, 125, 43, 255),  # Sober Ochre #B07D2B
+            "fill": (176, 125, 43, 16),
             "desc": "b) Solo Amazon, sin Netflix",
         },
         {
             "label": "c",
             "bbox": (pad_x - 8, 16, pad_x + 168, 125),  # Top-left LEFT JOIN
             "badge_pos": (pad_x + 164, 22),
-            "color": (5, 150, 105, 255),  # Emerald #059669
-            "fill": (5, 150, 105, 18),
+            "color": (46, 111, 94, 255),   # Sober Forest #2E6F5E
+            "fill": (46, 111, 94, 16),
             "desc": "c) Netflix + Disney+ (en Netflix)",
         },
     ]
@@ -174,8 +174,8 @@ def mark_venn_diagram(docx_path, out_path) -> None:
     bar_y0 = h * scale + 8 * scale
     draw.rectangle(
         [14 * scale, bar_y0, canvas_w - 14 * scale, canvas.height - 8 * scale],
-        fill=(248, 250, 252, 255),
-        outline=(203, 213, 225, 255),
+        fill=(245, 246, 248, 255),
+        outline=(203, 210, 217, 255),
         width=2 * scale,
     )
     ly = bar_y0 + 19 * scale
@@ -184,7 +184,7 @@ def mark_venn_diagram(docx_path, out_path) -> None:
         dot_r = 7 * scale
         cx = x_offsets[idx] * scale
         draw.ellipse([cx - dot_r, ly - dot_r, cx + dot_r, ly + dot_r], fill=sel["color"])
-        draw.text((cx + 12 * scale, ly), sel["desc"], fill=(15, 23, 42, 255), font=font_leg, anchor="lm")
+        draw.text((cx + 12 * scale, ly), sel["desc"], fill=(30, 36, 43, 255), font=font_leg, anchor="lm")
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     canvas.convert("RGB").save(out_path, format="PNG", dpi=(300, 300))

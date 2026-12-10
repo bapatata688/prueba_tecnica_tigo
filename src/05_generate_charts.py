@@ -23,27 +23,27 @@ def load_commercial_metrics() -> dict[str, Any]:
 
 
 def configure_style() -> None:
-    """Apply consistent corporate typography and clean white styling."""
+    """Apply sober thesis-grade typography and clean editorial styling."""
     plt.rcParams.update(
         {
             "figure.facecolor": "#FFFFFF",
             "axes.facecolor": "#FFFFFF",
             "axes.edgecolor": PALETTE["BORDER"],
-            "axes.linewidth": 0.9,
-            "axes.titlesize": 13,
+            "axes.linewidth": 0.85,
+            "axes.titlesize": 12.5,
             "axes.titleweight": "bold",
             "axes.titlecolor": PALETTE["DARK"],
-            "axes.labelsize": 10.5,
+            "axes.labelsize": 10.0,
             "axes.labelcolor": PALETTE["SLATE"],
             "xtick.color": PALETTE["SLATE"],
             "ytick.color": PALETTE["SLATE"],
-            "xtick.labelsize": 9.5,
-            "ytick.labelsize": 9.5,
+            "xtick.labelsize": 9.3,
+            "ytick.labelsize": 9.3,
             "font.family": "sans-serif",
             "font.sans-serif": ["DejaVu Sans", "Arial", "Segoe UI"],
-            "grid.color": "#E2E8F0",
-            "grid.linestyle": "--",
-            "grid.linewidth": 0.6,
+            "grid.color": "#E6E9EE",
+            "grid.linestyle": ":",
+            "grid.linewidth": 0.65,
             "text.parse_math": False,
         }
     )
@@ -68,22 +68,25 @@ def add_header_and_footer(
     subtitle: str,
     source: str = "Fuente: DB TechPro 2027 (n = 42,066 registros | Ventas totales: $234.05M USD).",
 ) -> None:
-    """Add uniform executive title, subtitle, and source footer to a figure."""
+    """Add uniform thesis-grade serif title, subtitle, and source footer to a figure."""
     fig.text(
         0.04,
         0.955,
         title,
-        fontsize=14,
+        fontsize=13.8,
         fontweight="bold",
+        fontfamily="serif",
         color=PALETTE["NAVY"],
         ha="left",
         va="top",
     )
     fig.text(
         0.04,
-        0.910,
+        0.908,
         subtitle,
-        fontsize=10,
+        fontsize=9.8,
+        fontfamily="serif",
+        style="italic",
         color=PALETTE["SLATE"],
         ha="left",
         va="top",
@@ -92,7 +95,7 @@ def add_header_and_footer(
         0.04,
         0.015,
         source,
-        fontsize=8.2,
+        fontsize=8.1,
         color=PALETTE["SLATE"],
         ha="left",
         va="bottom",
@@ -196,18 +199,18 @@ def chart_01_monthly_trend(metrics: dict[str, Any]) -> Path:
                 zorder=6,
             )
 
-    # Callout boxes with generous headroom
+    # Callout boxes with generous headroom and sober thesis palette
     ax.annotate(
         "Pico Diciembre: $29.15M (+45.2% MoM)\nHardware explota +358.2% ($1.75M -> $8.01M)",
         xy=(11, totals[11] + 2.1),
         xytext=(8.35, 31.8),
         ha="center",
         va="center",
-        fontsize=8.8,
+        fontsize=8.7,
         fontweight="bold",
         color=PALETTE["DARK"],
-        bbox=dict(boxstyle="round,pad=0.45", facecolor="#FEF3C7", edgecolor=PALETTE["GOLD"], lw=1.2),
-        arrowprops=dict(arrowstyle="->", color=PALETTE["GOLD"], lw=1.5, connectionstyle="arc3,rad=-0.12"),
+        bbox=dict(boxstyle="round,pad=0.45", facecolor=PALETTE["IVORY"], edgecolor=PALETTE["GOLD"], lw=0.95),
+        arrowprops=dict(arrowstyle="->", color=PALETTE["GOLD"], lw=1.25, connectionstyle="arc3,rad=-0.12"),
         zorder=7,
     )
 
@@ -217,11 +220,11 @@ def chart_01_monthly_trend(metrics: dict[str, Any]) -> Path:
         xytext=(1.85, 25.4),
         ha="center",
         va="center",
-        fontsize=8.5,
+        fontsize=8.4,
         color=PALETTE["CORAL"],
         fontweight="bold",
-        bbox=dict(boxstyle="round,pad=0.35", facecolor="#FEF2F2", edgecolor=PALETTE["CORAL"], lw=1.0),
-        arrowprops=dict(arrowstyle="->", color=PALETTE["CORAL"], lw=1.2, connectionstyle="arc3,rad=0.15"),
+        bbox=dict(boxstyle="round,pad=0.35", facecolor=PALETTE["IVORY"], edgecolor=PALETTE["CORAL"], lw=0.9),
+        arrowprops=dict(arrowstyle="->", color=PALETTE["CORAL"], lw=1.1, connectionstyle="arc3,rad=0.15"),
         zorder=7,
     )
 
@@ -315,11 +318,11 @@ def chart_02_channel_product_mix(metrics: dict[str, Any]) -> Path:
         xytext=(88.0, 0.98),
         ha="left",
         va="center",
-        fontsize=8.8,
+        fontsize=8.7,
         fontweight="bold",
         color=PALETTE["NAVY"],
-        bbox=dict(boxstyle="round,pad=0.45", facecolor=PALETTE["LIGHT_BLUE"], edgecolor=PALETTE["CYAN"], lw=1.2),
-        arrowprops=dict(arrowstyle="->", color=PALETTE["CYAN"], lw=1.4, connectionstyle="arc3,rad=-0.18"),
+        bbox=dict(boxstyle="round,pad=0.45", facecolor=PALETTE["IVORY"], edgecolor=PALETTE["CYAN"], lw=0.95),
+        arrowprops=dict(arrowstyle="->", color=PALETTE["CYAN"], lw=1.2, connectionstyle="arc3,rad=-0.18"),
         zorder=6,
     )
 
@@ -360,7 +363,7 @@ def chart_03_zone_channel_matrix(metrics: dict[str, Any]) -> Path:
     fig.subplots_adjust(left=0.15, right=0.87, top=0.80, bottom=0.17)
 
     cmap = LinearSegmentedColormap.from_list(
-        "tigo_blues", ["#F8FAFC", "#BAE6FD", "#38BDF8", PALETTE["CYAN"], PALETTE["NAVY"]]
+        "thesis_slate_blues", ["#F5F6F8", "#DCE4EE", "#9FB4CE", PALETTE["CYAN"], PALETTE["NAVY"]]
     )
     im = ax.imshow(pct_zone, cmap=cmap, aspect="auto", vmin=0, vmax=60)
 
@@ -397,7 +400,7 @@ def chart_03_zone_channel_matrix(metrics: dict[str, Any]) -> Path:
             0.96,
             fill=False,
             edgecolor=PALETTE["CORAL"],
-            linewidth=2.6,
+            linewidth=2.0,
             linestyle="-",
             zorder=5,
         )
@@ -411,7 +414,7 @@ def chart_03_zone_channel_matrix(metrics: dict[str, Any]) -> Path:
             fontsize=7.3,
             fontweight="bold",
             color=PALETTE["CORAL"],
-            bbox=dict(boxstyle="round,pad=0.15", facecolor="#FEF2F2", edgecolor=PALETTE["CORAL"], lw=0.8),
+            bbox=dict(boxstyle="round,pad=0.15", facecolor=PALETTE["IVORY"], edgecolor=PALETTE["CORAL"], lw=0.8),
             zorder=6,
         )
 
@@ -480,17 +483,17 @@ def chart_04_state_pareto(metrics: dict[str, Any]) -> Path:
         )
 
     # Separator line below Top 5 (between rank 5 and rank 6)
-    ax.axhline(8.5, color=PALETTE["GOLD"], linestyle="--", linewidth=1.6, zorder=4)
+    ax.axhline(8.5, color=PALETTE["GOLD"], linestyle="--", linewidth=1.4, zorder=4)
     ax.text(
         70.5,
         8.68,
         "Top 5 Estados = 59.9% ($140.10M)",
         ha="right",
         va="bottom",
-        fontsize=9.2,
+        fontsize=9.1,
         fontweight="bold",
         color=PALETTE["DARK"],
-        bbox=dict(boxstyle="round,pad=0.35", facecolor="#FEF3C7", edgecolor=PALETTE["GOLD"], lw=1.1),
+        bbox=dict(boxstyle="round,pad=0.35", facecolor=PALETTE["IVORY"], edgecolor=PALETTE["GOLD"], lw=0.95),
         zorder=5,
     )
 
@@ -504,8 +507,8 @@ def chart_04_state_pareto(metrics: dict[str, Any]) -> Path:
         fontsize=8.5,
         fontweight="bold",
         color=PALETTE["NAVY"],
-        bbox=dict(boxstyle="round,pad=0.4", facecolor=PALETTE["LIGHT_BLUE"], edgecolor=PALETTE["NAVY"], lw=1.1),
-        arrowprops=dict(arrowstyle="->", color=PALETTE["NAVY"], lw=1.3, connectionstyle="arc3,rad=-0.15"),
+        bbox=dict(boxstyle="round,pad=0.4", facecolor=PALETTE["IVORY"], edgecolor=PALETTE["NAVY"], lw=0.95),
+        arrowprops=dict(arrowstyle="->", color=PALETTE["NAVY"], lw=1.2, connectionstyle="arc3,rad=-0.15"),
         zorder=6,
     )
 
@@ -573,11 +576,11 @@ def chart_05_dec_lift_channels(metrics: dict[str, Any]) -> Path:
         xytext=(2.05, 82),
         ha="center",
         va="center",
-        fontsize=9.0,
+        fontsize=8.9,
         fontweight="bold",
         color=PALETTE["DARK"],
-        bbox=dict(boxstyle="round,pad=0.45", facecolor="#FEF2F2", edgecolor=PALETTE["CORAL"], lw=1.2),
-        arrowprops=dict(arrowstyle="->", color=PALETTE["CORAL"], lw=1.4, connectionstyle="arc3,rad=-0.2"),
+        bbox=dict(boxstyle="round,pad=0.45", facecolor=PALETTE["IVORY"], edgecolor=PALETTE["CORAL"], lw=0.95),
+        arrowprops=dict(arrowstyle="->", color=PALETTE["CORAL"], lw=1.2, connectionstyle="arc3,rad=-0.2"),
         zorder=6,
     )
 
@@ -605,16 +608,16 @@ def chart_06_own_stores_vs_app(metrics: dict[str, Any]) -> Path:
 
     # Panel 1: Indexed Jan = 100
     style_axes(ax1, grid_axis="y")
-    ax1.axvspan(8.5, 11.5, color="#FEF3C7", alpha=0.45, zorder=1, label="Ventana Q4 (Oct–Dic)")
+    ax1.axvspan(8.5, 11.5, color=PALETTE["IVORY"], alpha=0.85, zorder=1, label="Ventana Q4 (Oct–Dic)")
     ax1.axhline(100, color=PALETTE["SLATE"], linestyle=":", linewidth=1.1, zorder=2)
-    ax1.plot(x, app_idx, color=PALETTE["CYAN"], marker="o", lw=2.4, ms=5.5, label="APP (Índice Ene=100)", zorder=4)
-    ax1.plot(x, own_idx, color=PALETTE["CORAL"], marker="s", lw=2.4, ms=5.5, label="OWN STORES (Índice Ene=100)", zorder=4)
+    ax1.plot(x, app_idx, color=PALETTE["CYAN"], marker="o", lw=2.3, ms=5.2, label="APP (Índice Ene=100)", zorder=4)
+    ax1.plot(x, own_idx, color=PALETTE["CORAL"], marker="s", lw=2.3, ms=5.2, label="OWN STORES (Índice Ene=100)", zorder=4)
 
     ax1.text(11, app_idx[-1] + 8, f"{app_idx[-1]:.0f}", ha="center", va="bottom", fontsize=9, fontweight="bold", color=PALETTE["NAVY"])
     ax1.text(10, own_idx[10] - 12, f"{own_idx[10]:.0f} (piso)", ha="center", va="top", fontsize=8.5, fontweight="bold", color=PALETTE["CORAL"])
     ax1.text(11, own_idx[-1] + 7, f"{own_idx[-1]:.0f}", ha="center", va="bottom", fontsize=8.8, fontweight="bold", color=PALETTE["CORAL"])
 
-    ax1.set_title("A. Trayectoria Indexada (Enero = 100)", fontsize=11, fontweight="bold", color=PALETTE["DARK"], pad=10)
+    ax1.set_title("A. Trayectoria Indexada (Enero = 100)", fontsize=10.8, fontweight="bold", fontfamily="serif", color=PALETTE["DARK"], pad=10)
     ax1.set_xticks(x)
     ax1.set_xticklabels(months, fontsize=8.8, fontweight="bold")
     ax1.set_ylim(0, 260)
@@ -623,8 +626,8 @@ def chart_06_own_stores_vs_app(metrics: dict[str, Any]) -> Path:
 
     # Panel 2: Dual-axis absolute sales ($M) to reveal scale + trajectory
     style_axes(ax2, grid_axis="y")
-    ax2.axvspan(8.5, 11.5, color="#FEF3C7", alpha=0.45, zorder=1)
-    l1 = ax2.plot(x, app_m, color=PALETTE["NAVY"], marker="o", lw=2.4, ms=5.5, label="APP ($M, eje izq.)", zorder=4)
+    ax2.axvspan(8.5, 11.5, color=PALETTE["IVORY"], alpha=0.85, zorder=1)
+    l1 = ax2.plot(x, app_m, color=PALETTE["NAVY"], marker="o", lw=2.3, ms=5.2, label="APP ($M, eje izq.)", zorder=4)
     ax2.set_ylabel("Ventas APP (USD Millones)", color=PALETTE["NAVY"], fontweight="bold")
     ax2.tick_params(axis="y", labelcolor=PALETTE["NAVY"])
     ax2.yaxis.set_major_formatter(mtick.StrMethodFormatter("${x:.0f}M"))
@@ -634,7 +637,7 @@ def chart_06_own_stores_vs_app(metrics: dict[str, Any]) -> Path:
     ax2_r.spines["top"].set_visible(False)
     ax2_r.spines["left"].set_visible(False)
     ax2_r.spines["right"].set_color(PALETTE["CORAL"])
-    l2 = ax2_r.plot(x, own_m * 1000, color=PALETTE["CORAL"], marker="s", lw=2.2, ms=5.2, linestyle="--", label="OWN STORES ($K, eje der.)", zorder=5)
+    l2 = ax2_r.plot(x, own_m * 1000, color=PALETTE["CORAL"], marker="s", lw=2.1, ms=5.0, linestyle="--", label="OWN STORES ($K, eje der.)", zorder=5)
     ax2_r.set_ylabel("Ventas OWN STORES (Miles USD)", color=PALETTE["CORAL"], fontweight="bold")
     ax2_r.tick_params(axis="y", labelcolor=PALETTE["CORAL"])
     ax2_r.yaxis.set_major_formatter(mtick.StrMethodFormatter("${x:.0f}K"))
@@ -644,7 +647,7 @@ def chart_06_own_stores_vs_app(metrics: dict[str, Any]) -> Path:
     ax2_r.text(0.25, own_m[0] * 1000 + 8, f"${own_m[0]*1000:.0f}K", ha="left", va="center", fontsize=8.4, fontweight="bold", color=PALETTE["CORAL"])
     ax2_r.text(11, own_m[-1] * 1000 - 24, f"${own_m[-1]*1000:.0f}K", ha="center", va="top", fontsize=8.4, fontweight="bold", color=PALETTE["CORAL"])
 
-    ax2.set_title("B. Ventas Absolutas: APP ($M) vs. OWN STORES ($K)", fontsize=11, fontweight="bold", color=PALETTE["DARK"], pad=10)
+    ax2.set_title("B. Ventas Absolutas: APP ($M) vs. OWN STORES ($K)", fontsize=10.8, fontweight="bold", fontfamily="serif", color=PALETTE["DARK"], pad=10)
     ax2.set_xticks(x)
     ax2.set_xticklabels(months, fontsize=8.8, fontweight="bold")
     lines = l1 + l2

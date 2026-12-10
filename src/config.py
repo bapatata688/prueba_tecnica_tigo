@@ -20,18 +20,20 @@ OUT_XLSX_PATH = DELIVERABLES_DIR / "Prepaid Intern - Prueba Técnica y Comercial
 OUT_DOCX_PATH = DELIVERABLES_DIR / "Prepaid Intern - Prueba Técnica y Comercial 2.docx"
 OUT_PDF_PATH = DELIVERABLES_DIR / "Prepaid Intern - Prueba Técnica y Comercial 2.pdf"
 
-# Corporate color palette (Navy / Cyan / Slate)
+# Sober academic / thesis-grade corporate palette
 PALETTE = {
-    "NAVY": "#00377B",
-    "CYAN": "#00A3E0",
-    "DARK": "#0F172A",
-    "SLATE": "#475569",
-    "LIGHT_BG": "#F8FAFC",
-    "GOLD": "#F59E0B",
-    "CORAL": "#EF4444",
-    "MINT": "#10B981",
-    "BORDER": "#CBD5E1",
-    "LIGHT_BLUE": "#E0F2FE",
+    "NAVY": "#1B365D",       # Oxford Navy
+    "CYAN": "#4A6FA5",       # Sober Steel Blue (alias kept for compatibility)
+    "STEEL": "#4A6FA5",      # Steel Blue
+    "DARK": "#1E242B",       # Editorial Charcoal
+    "SLATE": "#5A6572",      # Sober Slate Gray
+    "LIGHT_BG": "#F5F6F8",   # Warm Stone Paper
+    "GOLD": "#B07D2B",       # Muted Antique Ochre
+    "CORAL": "#9B2C2C",      # Muted Burgundy Alert
+    "MINT": "#2E6F5E",       # Muted Forest Green
+    "BORDER": "#CBD2D9",     # Fine Booktabs Rule
+    "LIGHT_BLUE": "#E8EEF5", # Subtle Slate Tint
+    "IVORY": "#FAF8F5",      # Subtle Ivory Callout Fill
 }
 
 MONTH_ORDER = [

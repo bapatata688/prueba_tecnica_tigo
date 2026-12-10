@@ -33,8 +33,9 @@ def create_formats(wb: xlsxwriter.Workbook) -> dict:
     light_bg = PALETTE["LIGHT_BG"]
     light_blue = PALETTE["LIGHT_BLUE"]
     border = PALETTE["BORDER"]
+    ivory = PALETTE["IVORY"]
 
-    base = {"font_name": "Calibri", "font_color": dark}
+    base = {"font_name": "Segoe UI", "font_color": dark}
 
     fmt = {
         "banner_title": wb.add_format(
@@ -80,7 +81,7 @@ def create_formats(wb: xlsxwriter.Workbook) -> dict:
             {**base, "bold": True, "font_size": 10.5, "font_color": navy, "bg_color": light_blue, "align": "center", "valign": "vcenter", "border": 2, "border_color": cyan}
         ),
         "note_box": wb.add_format(
-            {**base, "font_size": 9.5, "font_color": slate, "bg_color": light_bg, "valign": "vcenter", "text_wrap": True, "border": 1, "border_color": border, "indent": 1}
+            {**base, "font_size": 9.5, "font_color": slate, "bg_color": ivory, "valign": "vcenter", "text_wrap": True, "border": 1, "border_color": border, "indent": 1}
         ),
         "kpi_lbl": wb.add_format(
             {**base, "bold": True, "font_size": 9, "font_color": slate, "bg_color": light_bg, "align": "center", "valign": "vcenter", "top": 2, "top_color": cyan, "left": 1, "right": 1, "left_color": border, "right_color": border}
@@ -152,10 +153,10 @@ def create_formats(wb: xlsxwriter.Workbook) -> dict:
             {**base, "bold": True, "font_size": 9.5, "font_color": navy, "bg_color": light_blue, "align": "right", "valign": "vcenter", "num_format": "#,##0", "border": 1, "border_color": navy}
         ),
         "badge_ok": wb.add_format(
-            {**base, "bold": True, "font_size": 9, "font_color": "#065F46", "bg_color": "#D1FAE5", "align": "center", "valign": "vcenter", "border": 1, "border_color": border}
+            {**base, "bold": True, "font_size": 9, "font_color": "#2E6F5E", "bg_color": "#E6F0EC", "align": "center", "valign": "vcenter", "border": 1, "border_color": border}
         ),
         "badge_warn": wb.add_format(
-            {**base, "bold": True, "font_size": 9, "font_color": "#92400E", "bg_color": "#FEF3C7", "align": "center", "valign": "vcenter", "border": 1, "border_color": border}
+            {**base, "bold": True, "font_size": 9, "font_color": "#8A5A12", "bg_color": "#FBF3E4", "align": "center", "valign": "vcenter", "border": 1, "border_color": border}
         ),
         "badge_info": wb.add_format(
             {**base, "bold": True, "font_size": 9, "font_color": navy, "bg_color": light_blue, "align": "center", "valign": "vcenter", "border": 1, "border_color": border}
@@ -164,11 +165,11 @@ def create_formats(wb: xlsxwriter.Workbook) -> dict:
             {**base, "bold": True, "font_size": 10, "font_color": "#FFFFFF", "bg_color": navy, "valign": "vcenter", "indent": 1}
         ),
         "insight_txt": wb.add_format(
-            {**base, "font_size": 9.5, "font_color": dark, "bg_color": light_bg, "valign": "vcenter", "text_wrap": True, "border": 1, "border_color": border, "indent": 1}
+            {**base, "font_size": 9.5, "font_color": dark, "bg_color": ivory, "valign": "vcenter", "text_wrap": True, "border": 1, "border_color": border, "indent": 1}
         ),
-        "raw_date": wb.add_format({"font_name": "Calibri", "font_size": 10, "num_format": "yyyy-mm-dd", "align": "center"}),
-        "raw_curr": wb.add_format({"font_name": "Calibri", "font_size": 10, "num_format": "$#,##0.00", "align": "right"}),
-        "raw_txt": wb.add_format({"font_name": "Calibri", "font_size": 10}),
+        "raw_date": wb.add_format({"font_name": "Segoe UI", "font_size": 10, "num_format": "yyyy-mm-dd", "align": "center"}),
+        "raw_curr": wb.add_format({"font_name": "Segoe UI", "font_size": 10, "num_format": "$#,##0.00", "align": "right"}),
+        "raw_txt": wb.add_format({"font_name": "Segoe UI", "font_size": 10}),
     }
     return fmt
 
@@ -577,10 +578,10 @@ def build_dashboard_sheet(wb: xlsxwriter.Workbook, fmt: dict, metrics: dict) -> 
             "marker": {"type": "circle", "size": 6, "border": {"color": navy}, "fill": {"color": cyan}},
         }
     )
-    ch1.set_title({"name": "1. Evolución Mensual de Ventas 2027 (USD)", "name_font": {"name": "Calibri", "size": 11, "bold": True, "color": dark}})
+    ch1.set_title({"name": "1. Evolución Mensual de Ventas 2027 (USD)", "name_font": {"name": "Segoe UI", "size": 11, "bold": True, "color": dark}})
     ch1.set_legend({"none": True})
-    ch1.set_x_axis({"num_font": {"name": "Calibri", "size": 8.5, "color": dark}})
-    ch1.set_y_axis({"num_format": "$#,##0.0,,\"M\"", "num_font": {"name": "Calibri", "size": 8.5, "color": dark}, "major_gridlines": {"visible": True, "line": {"color": "#E2E8F0"}}})
+    ch1.set_x_axis({"num_font": {"name": "Segoe UI", "size": 8.5, "color": dark}})
+    ch1.set_y_axis({"num_format": "$#,##0.0,,\"M\"", "num_font": {"name": "Segoe UI", "size": 8.5, "color": dark}, "major_gridlines": {"visible": True, "line": {"color": "#E2E8F0"}}})
     ch1.set_chartarea({"border": {"color": border, "width": 1}})
     ch1.set_plotarea({"border": {"none": True}})
     ch1.set_size({"width": 870, "height": 330})
@@ -595,13 +596,13 @@ def build_dashboard_sheet(wb: xlsxwriter.Workbook, fmt: dict, metrics: dict) -> 
             "values": "=Dashboard!$C$29:$C$32",
             "fill": {"color": navy},
             "border": {"none": True},
-            "data_labels": {"value": True, "num_format": dyn_lbl_fmt, "font": {"name": "Calibri", "size": 8.5, "color": dark}},
+            "data_labels": {"value": True, "num_format": dyn_lbl_fmt, "font": {"name": "Segoe UI", "size": 8.5, "color": dark}},
         }
     )
-    ch2.set_title({"name": "2. Ventas por Canal (USD)", "name_font": {"name": "Calibri", "size": 10.5, "bold": True, "color": dark}})
+    ch2.set_title({"name": "2. Ventas por Canal (USD)", "name_font": {"name": "Segoe UI", "size": 10.5, "bold": True, "color": dark}})
     ch2.set_legend({"none": True})
-    ch2.set_y_axis({"reverse": True, "num_font": {"name": "Calibri", "size": 8.5, "color": dark}})
-    ch2.set_x_axis({"num_format": "$#,##0.0,,\"M\"", "num_font": {"name": "Calibri", "size": 8, "color": dark}, "major_gridlines": {"visible": True, "line": {"color": "#E2E8F0"}}})
+    ch2.set_y_axis({"reverse": True, "num_font": {"name": "Segoe UI", "size": 8.5, "color": dark}})
+    ch2.set_x_axis({"num_format": "$#,##0.0,,\"M\"", "num_font": {"name": "Segoe UI", "size": 8, "color": dark}, "major_gridlines": {"visible": True, "line": {"color": "#E2E8F0"}}})
     ch2.set_chartarea({"border": {"color": border, "width": 1}})
     ch2.set_plotarea({"border": {"none": True}})
     ch2.set_size({"width": 430, "height": 285})
@@ -615,11 +616,11 @@ def build_dashboard_sheet(wb: xlsxwriter.Workbook, fmt: dict, metrics: dict) -> 
             "categories": "=Dashboard!$B$37:$B$38",
             "values": "=Dashboard!$C$37:$C$38",
             "points": [{"fill": {"color": navy}}, {"fill": {"color": cyan}}],
-            "data_labels": {"percentage": True, "category": True, "font": {"name": "Calibri", "size": 9, "bold": True}},
+            "data_labels": {"percentage": True, "category": True, "font": {"name": "Segoe UI", "size": 9, "bold": True}},
         }
     )
-    ch3.set_title({"name": "3. Mix de Producto (Software vs Hardware)", "name_font": {"name": "Calibri", "size": 10.5, "bold": True, "color": dark}})
-    ch3.set_legend({"position": "bottom", "font": {"name": "Calibri", "size": 8.5, "color": dark}})
+    ch3.set_title({"name": "3. Mix de Producto (Software vs Hardware)", "name_font": {"name": "Segoe UI", "size": 10.5, "bold": True, "color": dark}})
+    ch3.set_legend({"position": "bottom", "font": {"name": "Segoe UI", "size": 8.5, "color": dark}})
     ch3.set_hole_size(55)
     ch3.set_chartarea({"border": {"color": border, "width": 1}})
     ch3.set_size({"width": 430, "height": 285})
@@ -635,15 +636,15 @@ def build_dashboard_sheet(wb: xlsxwriter.Workbook, fmt: dict, metrics: dict) -> 
             "points": [
                 {"fill": {"color": navy}},
                 {"fill": {"color": cyan}},
-                {"fill": {"color": "#38BDF8"}},
+                {"fill": {"color": "#7A93B5"}},
             ],
-            "data_labels": {"value": True, "num_format": dyn_lbl_fmt, "font": {"name": "Calibri", "size": 8.5, "color": dark}},
+            "data_labels": {"value": True, "num_format": dyn_lbl_fmt, "font": {"name": "Segoe UI", "size": 8.5, "color": dark}},
         }
     )
-    ch4.set_title({"name": "4. Ventas por Zona (USD)", "name_font": {"name": "Calibri", "size": 10.5, "bold": True, "color": dark}})
+    ch4.set_title({"name": "4. Ventas por Zona (USD)", "name_font": {"name": "Segoe UI", "size": 10.5, "bold": True, "color": dark}})
     ch4.set_legend({"none": True})
-    ch4.set_x_axis({"num_font": {"name": "Calibri", "size": 9, "color": dark}})
-    ch4.set_y_axis({"num_format": "$#,##0.0,,\"M\"", "num_font": {"name": "Calibri", "size": 8, "color": dark}, "major_gridlines": {"visible": True, "line": {"color": "#E2E8F0"}}})
+    ch4.set_x_axis({"num_font": {"name": "Segoe UI", "size": 9, "color": dark}})
+    ch4.set_y_axis({"num_format": "$#,##0.0,,\"M\"", "num_font": {"name": "Segoe UI", "size": 8, "color": dark}, "major_gridlines": {"visible": True, "line": {"color": "#E2E8F0"}}})
     ch4.set_chartarea({"border": {"color": border, "width": 1}})
     ch4.set_plotarea({"border": {"none": True}})
     ch4.set_size({"width": 430, "height": 265})
@@ -660,10 +661,10 @@ def build_dashboard_sheet(wb: xlsxwriter.Workbook, fmt: dict, metrics: dict) -> 
             "border": {"none": True},
         }
     )
-    ch5.set_title({"name": "5. Desempeño por Estado — 14 Estados (USD)", "name_font": {"name": "Calibri", "size": 10.5, "bold": True, "color": dark}})
+    ch5.set_title({"name": "5. Desempeño por Estado — 14 Estados (USD)", "name_font": {"name": "Segoe UI", "size": 10.5, "bold": True, "color": dark}})
     ch5.set_legend({"none": True})
-    ch5.set_y_axis({"reverse": True, "num_font": {"name": "Calibri", "size": 8, "color": dark}})
-    ch5.set_x_axis({"num_format": "$#,##0.0,,\"M\"", "num_font": {"name": "Calibri", "size": 8, "color": dark}, "major_gridlines": {"visible": True, "line": {"color": "#E2E8F0"}}})
+    ch5.set_y_axis({"reverse": True, "num_font": {"name": "Segoe UI", "size": 8, "color": dark}})
+    ch5.set_x_axis({"num_format": "$#,##0.0,,\"M\"", "num_font": {"name": "Segoe UI", "size": 8, "color": dark}, "major_gridlines": {"visible": True, "line": {"color": "#E2E8F0"}}})
     ch5.set_chartarea({"border": {"color": border, "width": 1}})
     ch5.set_plotarea({"border": {"none": True}})
     ch5.set_size({"width": 430, "height": 545})
