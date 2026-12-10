@@ -3,7 +3,7 @@
 > **RECORDATORIO ANTES DE ENVIAR:**
 > 1. Utiliza **Responder a todos (Reply All)** sobre el correo original de **Esmeralda Rivera Cartagena** para mantener en copia (CC) a todas las personas incluidas en la invitación.
 > 2. Adjunta los **3 archivos** ubicados en `deliverables/` conservando exactamente sus nombres originales.
-> 3. Si decides incluir los enlaces opcionales, reemplaza `[LINK_REPOSITORIO_GITHUB]` y `[LINK_DASHBOARD_LOOKER_STUDIO]` (o elimina la sección si prefieres enviar solo los adjuntos).
+> 3. Verifica que ambos enlaces opcionales abajo (GitHub y Looker Studio con acceso *"Cualquier persona con el enlace puede ver"*) abran correctamente antes de enviar.
 
 ---
 
@@ -48,7 +48,7 @@ Por este medio hago entrega formal de la resolución del **Caso Práctico — Pr
 ### Recursos Complementarios (Opcionales)
 
 - **Repositorio de código reproducible (Python + SQL/DuckDB + Pipeline):** https://github.com/bapatata688/prueba_tecnica_tigo
-- **Dashboard interactivo en Google Looker Studio:** `[LINK_DASHBOARD_LOOKER_STUDIO]`
+- **Dashboard interactivo en Google Looker Studio:** https://datastudio.google.com/reporting/6c35f911-aaf1-41e1-9e09-ef03d1e7e950
 
 Quedo atento a cualquier consulta o comentario adicional, así como a los siguientes pasos del proceso.
 

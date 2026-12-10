@@ -540,6 +540,7 @@ def add_docx_callout(
     text: str,
     border_hex: str | None = None,
     bg_hex: str | None = None,
+    trailing_spacer: bool = True,
 ) -> None:
     """Render a sober academic callout box in Ivory or Warm Stone with crisp left rule."""
     b_hex = (border_hex or PALETTE["NAVY"]).lstrip("#")
@@ -576,7 +577,13 @@ def add_docx_callout(
     rb.font.color.rgb = hex_to_rgb(PALETTE["DARK"])
     sp = doc.add_paragraph()
     sp.paragraph_format.space_before = Pt(0)
-    sp.paragraph_format.space_after = Pt(4)
+    if trailing_spacer:
+        sp.paragraph_format.space_after = Pt(4)
+    else:
+        sp.paragraph_format.space_after = Pt(0)
+        sp.paragraph_format.line_spacing = Pt(1)
+        r_min = sp.add_run("")
+        r_min.font.size = Pt(1)
 
 
 def add_docx_kpi_grid(doc: Document, cards: list[tuple[str, str, str]]) -> None:
@@ -1161,6 +1168,7 @@ def build_docx_report(data: dict[str, Any], out_path: Path) -> None:
         "Todo el análisis se ejecutó mediante un flujo reproducible en Python (pandas, DuckDB, matplotlib, python-docx y ReportLab) con validación cruzada en Excel y arquitectura de indicadores diseñada para Looker Studio. Se preservaron íntegramente los 42,066 registros oficiales de DB TechPro 2027 ($234,045,986.47 USD), separando el diagnóstico de calidad de datos (materialidad neta <0.0003%). Las consultas SQL ANSI de DB Streaming fueron verificadas en DuckDB sobre las 4 tablas originales, confirmando exactitud entre los diagramas de Venn y las salidas de 4, 5 y 10 filas.",
         border_hex=PALETTE["STEEL"],
         bg_hex=PALETTE["IVORY"],
+        trailing_spacer=False,
     )
 
     DELIVERABLES_DIR.mkdir(parents=True, exist_ok=True)
