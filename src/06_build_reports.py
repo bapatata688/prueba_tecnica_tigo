@@ -439,7 +439,7 @@ def add_page_number_field(paragraph: Any) -> None:
             f'<w:pBdr {nsdecls("w")}><w:top w:val="single" w:sz="4" w:space="4" w:color="{border_hex}"/></w:pBdr>'
         )
     )
-    r_pre = paragraph.add_run("Prepaid Commercial Analytics Intern — Diego Escobar   |   Página ")
+    r_pre = paragraph.add_run("Página ")
     r_pre.font.name = DOCX_SANS
     r_pre.font.size = Pt(8.0)
     r_pre.font.color.rgb = hex_to_rgb(PALETTE["SLATE"])
@@ -775,21 +775,7 @@ def build_docx_report(data: dict[str, Any], out_path: Path) -> None:
     section.right_margin = Inches(0.85)
     section.different_first_page_header_footer = True
 
-    # Running Header & Footer (pages 2+)
-    hdr_p = section.header.paragraphs[0]
-    hdr_p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    steel_hex = PALETTE["STEEL"].lstrip("#")
-    hdr_p._p.get_or_add_pPr().append(
-        parse_xml(
-            f'<w:pBdr {nsdecls("w")}><w:bottom w:val="single" w:sz="6" w:space="4" w:color="{steel_hex}"/></w:pBdr>'
-        )
-    )
-    r_hdr = hdr_p.add_run("Prueba Técnica y Comercial — TechPro 2027 & DB Streaming SQL")
-    r_hdr.font.name = DOCX_SERIF
-    r_hdr.font.size = Pt(8.0)
-    r_hdr.font.italic = True
-    r_hdr.font.color.rgb = hex_to_rgb(PALETTE["SLATE"])
-
+    # Running Footer (pages 2+, no running header)
     ftr_p = section.footer.paragraphs[0]
     ftr_p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     add_page_number_field(ftr_p)
@@ -1246,31 +1232,14 @@ class NumberedCanvas(rl_canvas.Canvas):
         if page_num == 1:
             return
         self.saveState()
-        w, h = letter
+        w, _ = letter
         navy = colors.HexColor(PALETTE["NAVY"])
-        steel = colors.HexColor(PALETTE["STEEL"])
-        slate = colors.HexColor(PALETTE["SLATE"])
         border = colors.HexColor(PALETTE["BORDER"])
 
-        # Sober running header (serif italic + fine Steel Blue rule)
-        self.setFont(PDF_SERIF_ITALIC, 8.0)
-        self.setFillColor(slate)
-        self.drawRightString(
-            w - 0.65 * inch,
-            h - 0.42 * inch,
-            "Prueba Técnica y Comercial — TechPro 2027 & DB Streaming SQL",
-        )
-        self.setStrokeColor(steel)
-        self.setLineWidth(0.65)
-        self.line(0.65 * inch, h - 0.50 * inch, w - 0.65 * inch, h - 0.50 * inch)
-
-        # Sober running footer (fine rule + candidate + Página X de Y)
+        # Sober running footer (fine rule + Página X de Y only; no running header)
         self.setStrokeColor(border)
         self.setLineWidth(0.55)
         self.line(0.65 * inch, 0.55 * inch, w - 0.65 * inch, 0.55 * inch)
-        self.setFont(PDF_SERIF, 8.0)
-        self.setFillColor(slate)
-        self.drawString(0.65 * inch, 0.38 * inch, "Prepaid Commercial Analytics Intern — Candidato: Diego Escobar")
         self.setFont(PDF_SANS_BOLD, 8.0)
         self.setFillColor(navy)
         self.drawRightString(w - 0.65 * inch, 0.38 * inch, f"Página {page_num} de {total_pages}")
